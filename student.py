@@ -41,3 +41,5 @@ def delete_student():
             return
 
     print("Student not found.")
+def count_students():
+    print("Total students:", len(students)) 

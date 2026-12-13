@@ -3,7 +3,8 @@ from student import (
     add_student,
     view_students,
     search_student,
-    delete_student
+    delete_student,
+    count_students
 )
 
 while True:
@@ -12,7 +13,8 @@ while True:
     print("2. View Students")
     print("3. Search Student")
     print("4. Delete Student")
-    print("5. Exit")
+    print("5. Count Students")
+    print("6. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -25,6 +27,8 @@ while True:
     elif choice == "4":
         delete_student()
     elif choice == "5":
+        count_students()
+    elif choice == "6":
         print("Thank you!")
         break
     else:
