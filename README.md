@@ -18,3 +18,5 @@ A simple Student Management System using Python.
 Run the following command:
 
 python main.py
+## Developer
+Developed by Zaayid.
